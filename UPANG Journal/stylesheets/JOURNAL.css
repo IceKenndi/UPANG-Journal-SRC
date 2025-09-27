@@ -1,0 +1,804 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding-top: 178px;
+    background: linear-gradient();
+}
+
+body::-webkit-scrollbar {
+display: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #f4f4f4;
+    border-bottom: 2px solid #ddd;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.menu-toggle{
+    display: none;
+}
+.logo-text {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+}
+.logo-text h1{
+    font-size: 30px;
+}
+.logo {
+    width: 90px;
+    height: 90px;
+    margin-right: 8px;
+}
+.search-bar {
+    display: flex;
+    align-items: end;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 1250px;
+    position: relative;
+}
+
+.search-bar input {
+    width: 100%;
+    max-width: 300px;
+    padding: 5px;
+}
+.nav-links {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    padding: 10px 0;
+    border-bottom: 2px solid #ddd;
+    position: fixed;
+    top: 112px;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+.nav-buttons {
+    width: 340px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding: 5px 10px;
+}
+.nav-links a:hover {
+    color: #0056b3;
+}
+.univBG{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 178px;
+    position: absolute;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+
+/* CONTACT */
+
+.contact_info{
+    color: white;
+    border-top: 2px solid #ddd;
+    text-align: center;
+    background: linear-gradient(#233511, #384e24);
+}
+
+.contact_icon{
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 30px;
+    width: 30px;
+}
+
+.contact_group_one{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    list-style-type: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact_group_two{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    list-style-type: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+.contact_group_three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 15px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+    list-style-type: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer{        
+    padding-top: 999px;
+    padding-bottom: 0px;
+    width: 100vw;
+}
+
+@media screen and (max-width: 1440px){
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        padding-top: 178px;
+        background: linear-gradient();
+    }
+    
+    body::-webkit-scrollbar {
+    display: none;
+    }
+    
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        background-color: #f4f4f4;
+        border-bottom: 2px solid #ddd;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+    
+    .menu-toggle{
+        display: none;
+    }
+    .logo-text {
+        display: flex;
+        align-items: center;
+    }
+    .logo-text h1{
+        font-size: 30px;
+    }
+    .logo {
+        width: 90px;
+        height: 90px;
+        margin-right: 8px;
+    }
+    .search-bar {
+        display: flex;
+        align-items: end;
+        justify-content: flex-end;
+        width: 100%;
+        max-width: 1250px;
+        position: relative;
+    }
+    
+    .search-bar input {
+        width: 100%;
+        max-width: 300px;
+        padding: 5px;
+    }
+    .nav-links {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: rgba(255,255,255,0.7);
+        backdrop-filter: blur(10px);
+        padding: 10px 0;
+        border-bottom: 2px solid #ddd;
+        position: fixed;
+        top: 112px;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+    }
+    .nav-buttons {
+        width: 250px;
+    }
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+    .nav-links a:hover {
+        color: #0056b3;
+    }
+    .univBG{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 178px;
+        position: absolute;
+        object-fit: cover;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: -1;
+    }
+    
+    
+    /* CONTACT */
+    
+    .contact_info{
+        color: white;
+        border-top: 2px solid #ddd;
+        text-align: center;
+        background: linear-gradient(#233511, #384e24);
+    }
+    
+    .contact_icon{
+        margin-left: 10px;
+        margin-right: 10px;
+        height: 30px;
+        width: 30px;
+    }
+    
+    .contact_group_one{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        list-style-type: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .contact_group_two{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        list-style-type: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .contact_group_three{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 15px;
+        padding-bottom: 60px;
+        padding-left: 20px;
+        padding-right: 20px;
+        list-style-type: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    footer{
+        padding-top: 923px;
+        padding-bottom: 0px;
+        width: 140vw;
+    }
+}
+
+@media screen and (max-width: 1024px){
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        padding-top: 178px;
+        background: linear-gradient();
+    }
+    
+    body::-webkit-scrollbar {
+    display: none;
+    }
+    
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        background-color: #f4f4f4;
+        border-bottom: 2px solid #ddd;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+    
+    .menu-toggle{
+        display: none;
+    }
+    .logo-text {
+        display: flex;
+        align-items: center;
+    }
+    .logo-text h1{
+        font-size: 30px;
+    }
+    .logo {
+        width: 90px;
+        height: 90px;
+        margin-right: 8px;
+    }
+    .search-bar {
+        display: flex;
+        align-items: end;
+        justify-content: flex-end;
+        width: 100%;
+        max-width: 1250px;
+        position: relative;
+    }
+    
+    .search-bar input {
+        width: 100%;
+        max-width: 300px;
+        padding: 5px;
+    }
+    .nav-links {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: rgba(255,255,255,0.7);
+        backdrop-filter: blur(10px);
+        padding: 10px 0;
+        border-bottom: 2px solid #ddd;
+        position: fixed;
+        top: 112px;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+    }
+    .nav-buttons {
+        width: 250px;
+    }
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+    .nav-links a:hover {
+        color: #0056b3;
+    }
+    .univBG{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 178px;
+        position: absolute;
+        object-fit: cover;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+    }
+    
+    
+    /* CONTACT */
+    
+    .contact_info{
+        color: white;
+        border-top: 2px solid #ddd;
+        text-align: center;
+        background: linear-gradient(#233511, #384e24);
+    }
+    
+    .contact_icon{
+        margin-left: 10px;
+        margin-right: 10px;
+        height: 30px;
+        width: 30px;
+    }
+    
+    .contact_group_one{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        list-style-type: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .contact_group_two{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        list-style-type: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .contact_group_three{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 15px;
+        padding-bottom: 60px;
+        padding-left: 20px;
+        padding-right: 20px;
+        list-style-type: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    footer{
+        padding-top: 923px;
+        padding-bottom: 0px;
+        width: 1473px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    
+    body{
+        width: 100%;
+    }
+
+    .menu-container{
+        display: flex;
+        width: 160px;
+        justify-content: center;
+    }
+    
+    .menu-toggle {
+        display: block;
+        padding: 15px 20px; /* Adjusts button size */
+        font-size: 1rem; /* Relative sizing */
+        color: white;
+        background-color: #384e24;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+
+    .logo{
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo-text h1{
+        font-size: 20px;
+    }
+
+    .nav-links {
+        display: none; /* Hide navigation links by default */
+        flex-direction: column; /* Stack links vertically */
+        background-color: rgba(255,255,255,0.7);
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: absolute;
+        top: 92px;
+        width: 100%;
+        height: 30%;
+        margin: 0;
+        padding: 0;
+        z-index: 1000;
+        position: fixed;
+    }
+
+    .nav-buttons{
+        margin: 0.1vh;
+    }
+
+    .search-bar{
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex; /* Show links when the menu is toggled */
+    }
+
+    .nav-links a {
+        border-bottom: 1px solid #ddd;
+    }
+
+    .univBG{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures the video fills the screen */
+        z-index: -1; /* Places the video behind other content */
+    }
+
+    footer{
+        padding-top: 980px;
+        padding-bottom: 0px;
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 425px) {
+    
+    body{
+        width: 100%;
+    }
+
+    .menu-container{
+        display: flex;
+        width: 160px;
+        justify-content: center;
+    }
+    
+    .menu-toggle {
+        display: block;
+        padding: 15px 20px; /* Adjusts button size */
+        font-size: 1rem; /* Relative sizing */
+        color: white;
+        background-color: #384e24;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+
+    .logo{
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo-text h1{
+        font-size: 20px;
+    }
+
+    .nav-links {
+        display: none; /* Hide navigation links by default */
+        flex-direction: column; /* Stack links vertically */
+        background-color: rgba(255,255,255,0.7);
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: absolute;
+        top: 95px;
+        width: 100%;
+        height: 35%;
+        margin: 0;
+        padding: 0;
+        z-index: 1000;
+        position: fixed;
+    }
+
+    .nav-buttons{
+        margin-top: 1vh;
+    }
+
+    .search-bar{
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex; /* Show links when the menu is toggled */
+    }
+
+    .nav-links a {
+        border-bottom: 1px solid #ddd;
+    }
+
+    .univBG{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures the video fills the screen */
+        z-index: -1; /* Places the video behind other content */
+    }
+
+    footer{
+        padding-top: 980px;
+        padding-bottom: 0px;
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 375px) {
+    
+    body{
+        width: 100%;
+    }
+
+    .menu-container{
+        display: flex;
+        width: 160px;
+        justify-content: center;
+    }
+    
+    .menu-toggle {
+        display: block;
+        padding: 13px 17px; /* Adjusts button size */
+        font-size: 1rem; /* Relative sizing */
+        color: white;
+        background-color: #384e24;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+
+    .logo{
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo-text h1{
+        font-size: 18.4px;
+    }
+
+    .nav-links {
+        display: none; /* Hide navigation links by default */
+        flex-direction: column; /* Stack links vertically */
+        background-color: rgba(255,255,255,0.7);
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: absolute;
+        top: 92px;
+        width: 100%;
+        height: 40%;
+        margin: 0;
+        padding: 0;
+        z-index: 1000;
+        position: fixed;
+    }
+
+    .nav-buttons{
+        margin-top: 1.5vh;
+        width: 320px;
+    }
+
+    .search-bar{
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex; /* Show links when the menu is toggled */
+    }
+
+    .nav-links a {
+        border-bottom: 1px solid #ddd;
+    }
+
+    .univBG{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures the video fills the screen */
+        z-index: -1; /* Places the video behind other content */
+    }
+
+    footer{
+        padding-top: 980px;
+        padding-bottom: 0px;
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 320px) {
+    
+    body{
+        width: 100%;
+    }
+
+    .menu-container{
+        display: flex;
+        width: 160px;
+        justify-content: center;
+    }
+    
+    .menu-toggle {
+        display: block;
+        padding: 9px 13px; /* Adjusts button size */
+        font-size: 1rem; /* Relative sizing */
+        color: white;
+        background-color: #384e24;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+
+    .logo{
+        width: 65px;
+        height: 65px;
+    }
+
+    .logo-text h1{
+        font-size: 13.3px;
+    }
+
+    .nav-links {
+        display: none; /* Hide navigation links by default */
+        flex-direction: column; /* Stack links vertically */
+        background-color: rgba(255,255,255,0.7);
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: absolute;
+        top: 85px;
+        width: 100%;
+        height: 40%;
+        margin: 0;
+        padding: 0;
+        z-index: 1000;
+        position: fixed;
+    }
+
+    .nav-buttons{
+        margin-top: 1vh;
+        width: 260px;
+    }
+
+    .search-bar{
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex; /* Show links when the menu is toggled */
+    }
+
+    .nav-links a {
+        border-bottom: 1px solid #ddd;
+    }
+
+    .univBG{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures the video fills the screen */
+        z-index: -1; /* Places the video behind other content */
+    }
+
+    footer{
+        padding-top: 980px;
+        padding-bottom: 0px;
+        width: 100%;
+    }
+
+}

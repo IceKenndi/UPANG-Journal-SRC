@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding-top: 178px;
+}
+
+body::-webkit-scrollbar {
+display: none;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #f4f4f4;
+    border-bottom: 2px solid #ddd;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.logo-text {
+    display: flex;
+    align-items: center;
+}
+.logo-text h1{
+    font-size: 30px;
+}
+.logo {
+    width: 90px;
+    height: 90px;
+    margin-right: 8px;
+}
+.search-bar input {
+    padding: 5px;
+    font-size: 14px;
+    width: 300px;
+}
+.nav-links {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    padding: 10px 0;
+    border-bottom: 2px solid #ddd;
+    position: fixed;
+    top: 112px;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+.nav-buttons{
+    width: 340px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding: 5px 10px;
+}
+.nav-links a:hover {
+    color: #0056b3;
+}
+.univ{
+    object-fit: cover;
+    height: 735px;
+    width: 1920px;
+}
+.map{
+    background-color: #eaeaea;
+}
+.map_content{
+    object-fit: cover;
+    width: 10px;
+    padding-left: 10px;
+}
+.container {
+    display: flex;
+    height: 100vh; /* Full height of the viewport */
+}
+iframe {
+    border: none;
+}
+.right_frame{
+    width: 1420px;
+    overflow: auto;
+}
+.left_frame{
+    width: 500px;
+    overflow: auto;
+}
+.container{
+    overflow: auto;
+}
